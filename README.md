@@ -12,7 +12,13 @@
 
 <br/><br/>
 
-<a href="#-featured-projects">Projects</a> • <a href="#-tech-stack">Tech Stack</a> • <a href="#-how-i-build-rag-systems">Architecture</a> • <a href="#-github-activity">Activity</a> • <a href="#-connect-with-me">Connect</a>
+<p>
+<a href="#-featured-projects"><img src="https://img.shields.io/badge/%F0%9F%9A%80%20Projects-2575fc?style=for-the-badge" alt="🚀 Projects"/></a>
+<a href="#-tech-stack"><img src="https://img.shields.io/badge/%F0%9F%A7%B0%20Tech%20Stack-00a878?style=for-the-badge" alt="🧰 Tech Stack"/></a>
+<a href="#-how-i-build-rag-systems"><img src="https://img.shields.io/badge/%F0%9F%A7%A9%20Architecture-e8590c?style=for-the-badge" alt="🧩 Architecture"/></a>
+<a href="#-github-activity"><img src="https://img.shields.io/badge/%F0%9F%93%8A%20Activity-7048e8?style=for-the-badge" alt="📊 Activity"/></a>
+<a href="#-connect-with-me"><img src="https://img.shields.io/badge/%F0%9F%A4%9D%20Connect-d6336c?style=for-the-badge" alt="🤝 Connect"/></a>
+</p>
 
 </div>
 
@@ -105,7 +111,7 @@ class MaheshLeo:
 
 </details>
 
-<h2 align="center">🛠️ Tech Stack</h2>
+<h2 align="center">🧰 Tech Stack</h2>
 <p align="center"><img src="https://capsule-render.vercel.app/api?type=rect&color=00c9a7&height=3" width="100%" alt=""/></p>
 
 <h4 align="center">Languages, Frameworks, Databases & Tools</h4>
