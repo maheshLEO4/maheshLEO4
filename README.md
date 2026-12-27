@@ -1,8 +1,9 @@
+
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=Mahesh%20Leo&fontSize=50&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=AI%20Engineer%20%7C%20Full%20Stack%20Developer&descAlignY=55&descSize=20" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=Mahesh%20Leo&fontSize=50&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Backend%20Developer%20%7C%20AI%20Engineer&descAlignY=55&descSize=20" width="100%"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=3000&pause=1000&color=00F7FF&center=true&vCenter=true&width=700&lines=Building+AI+Applications;Exploring+LLMs+%26+RAG;Full+Stack+Development;Turning+Ideas+Into+Code" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=3000&pause=1000&color=00F7FF&center=true&vCenter=true&width=700&lines=Backend+Development;Building+AI+Applications;Exploring+LLMs+%26+RAG;AI+Agents+%7C+Machine+Learning;Turning+Ideas+Into+Code"/>
 
 <br/>
 
@@ -18,9 +19,10 @@
 
 ## 👨‍💻 About Me
 
-- 🚀 Interested in Artificial Intelligence and Full Stack Development
+- 🚀 Interested in Backend Development and Artificial Intelligence
 - 🤖 Building AI-powered applications using LLMs, RAG, and AI Agents
 - 🧠 Exploring Machine Learning, Deep Learning, and NLP
+- ⚙️ Developing backend services, APIs, and intelligent systems
 - 💻 Love solving problems and building real-world projects
 - 📚 Constantly learning new technologies and improving my skills
 
@@ -31,7 +33,23 @@
 ### Programming Languages
 
 <p>
-<img src="https://skillicons.dev/icons?i=python,java,js,html,css,sql"/>
+<img src="https://skillicons.dev/icons?i=python,java,js,sql"/>
+</p>
+
+### Backend Development
+
+<p>
+<img src="https://skillicons.dev/icons?i=flask,django,fastapi,nodejs,express"/>
+</p>
+
+### Backend Technologies
+
+<p>
+<img src="https://img.shields.io/badge/REST_APIs-009688?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Authentication-FF9800?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Backend_Architecture-6A0DAD?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Microservices-007ACC?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/API_Integration-4CAF50?style=for-the-badge"/>
 </p>
 
 ### AI / Machine Learning
@@ -40,21 +58,32 @@
 <img src="https://img.shields.io/badge/Machine_Learning-102230?style=for-the-badge&logo=scikitlearn&logoColor=orange"/>
 <img src="https://img.shields.io/badge/Deep_Learning-412991?style=for-the-badge&logo=pytorch&logoColor=white"/>
 <img src="https://img.shields.io/badge/NLP-005571?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Computer_Vision-008080?style=for-the-badge"/>
 <img src="https://img.shields.io/badge/LLMs-FF6F00?style=for-the-badge"/>
 <img src="https://img.shields.io/badge/RAG-6A0DAD?style=for-the-badge"/>
 <img src="https://img.shields.io/badge/AI_Agents-008080?style=for-the-badge"/>
 </p>
 
-### Frameworks & Tools
+### Generative AI Tools
 
 <p>
-<img src="https://skillicons.dev/icons?i=flask,django,fastapi,react,nodejs,git,github,vscode"/>
+<img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/LangGraph-121212?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Ollama-000000?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/HuggingFace-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black"/>
+<img src="https://img.shields.io/badge/Vector_Databases-5C2D91?style=for-the-badge"/>
 </p>
 
 ### Databases
 
 <p>
-<img src="https://skillicons.dev/icons?i=mysql,sqlite,mongodb"/>
+<img src="https://skillicons.dev/icons?i=mysql,sqlite,mongodb,postgres"/>
+</p>
+
+### Developer Tools
+
+<p>
+<img src="https://skillicons.dev/icons?i=git,github,docker,linux,vscode"/>
 </p>
 
 ---
@@ -74,6 +103,7 @@ AI-powered retrieval system using multiple specialized agents.
 </a>
 
 </td>
+
 <td width="50%">
 
 ### 🧠 GraphRAG
@@ -99,6 +129,7 @@ AI document assistant for intelligent document interaction.
 </a>
 
 </td>
+
 <td width="50%">
 
 ### 🗄️ Text-to-SQL
@@ -124,6 +155,7 @@ Chat with documents using AI and RAG.
 </a>
 
 </td>
+
 <td width="50%">
 
 ### 🧑‍💻 Coding Agent
@@ -137,6 +169,32 @@ An AI agent that can interact with code and developer tools.
 </td>
 </tr>
 </table>
+
+---
+
+## 📂 Other Projects
+
+<p>
+<a href="https://github.com/maheshLEO4/Vector_Quiz">
+<img src="https://img.shields.io/badge/Vector_Quiz-4285F4?style=for-the-badge&logo=github"/>
+</a>
+
+<a href="https://github.com/maheshLEO4/Medi_Bot">
+<img src="https://img.shields.io/badge/Medi_Bot-00A86B?style=for-the-badge&logo=github"/>
+</a>
+
+<a href="https://github.com/maheshLEO4/textbook-rag">
+<img src="https://img.shields.io/badge/Textbook_RAG-6A0DAD?style=for-the-badge&logo=github"/>
+</a>
+
+<a href="https://github.com/maheshLEO4/MYSQL-mcp">
+<img src="https://img.shields.io/badge/MySQL_MCP-4479A1?style=for-the-badge&logo=mysql&logoColor=white"/>
+</a>
+
+<a href="https://github.com/maheshLEO4/MACHINE_LEARNING">
+<img src="https://img.shields.io/badge/Machine_Learning-FF6F00?style=for-the-badge&logo=github"/>
+</a>
+</p>
 
 ---
 
@@ -156,11 +214,21 @@ An AI agent that can interact with code and developer tools.
 
 ---
 
-## 🐍 Contribution Graph
+## 📈 Contribution Activity
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/maheshLEO4/maheshLEO4/output/github-contribution-grid-snake.svg" width="100%"/>
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=maheshLEO4&theme=tokyo-night&hide_border=true&area=true" width="100%"/>
+
+</div>
+
+---
+
+## 🏆 GitHub Trophies
+
+<div align="center">
+
+<img src="https://github-profile-trophy.vercel.app/?username=maheshLEO4&theme=tokyonight&no-frame=true&no-bg=true&row=1&column=6" width="100%"/>
 
 </div>
 
@@ -168,11 +236,14 @@ An AI agent that can interact with code and developer tools.
 
 ## 🎯 Currently Focusing On
 
-- 🔥 Generative AI and LLM Applications
-- 🧩 Retrieval-Augmented Generation (RAG)
-- 🤖 Multi-Agent Systems
-- 🌐 Full Stack Web Development
-- 🏗️ Building production-ready AI projects
+<p>
+<img src="https://img.shields.io/badge/Generative_AI-FF6F00?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/LLM_Applications-6A0DAD?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/RAG_Systems-008080?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Multi_Agent_Systems-005571?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Backend_Engineering-009688?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Production_Ready_AI-412991?style=for-the-badge"/>
+</p>
 
 ---
 
@@ -194,7 +265,11 @@ An AI agent that can interact with code and developer tools.
 
 </div>
 
+---
+
 <div align="center">
+
+### 💡 "Building intelligent systems, one line of code at a time."
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=120&section=footer"/>
 
